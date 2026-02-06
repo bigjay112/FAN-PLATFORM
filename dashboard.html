@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<h1>Admin Dashboard</h1>
+<button onclick="logout()">Logout</button>
+<hr>
+
+<h2>Add Celebrity</h2>
+<input id="name" placeholder="Celebrity Name">
+<input id="telegram" placeholder="Telegram Link">
+<textarea id="bio" placeholder="Biography"></textarea>
+<button onclick="addCelebrity()">Add Celebrity</button>
+
+<hr>
+
+<h2>Post Update</h2>
+<input id="updateTitle" placeholder="Update Title">
+<textarea id="updateContent" placeholder="Update Content"></textarea>
+<button onclick="addUpdate()">Post Update</button>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
